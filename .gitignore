@@ -44,3 +44,25 @@ desktop.ini
 # Temporary files
 *.log
 *.tmp
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Outputs de tests
+screenshots/
+videos/
+test-results/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
